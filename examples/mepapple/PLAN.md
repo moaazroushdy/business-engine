@@ -37,6 +37,11 @@ Three tiers, each price anchored to a named number: one unit, a multi-unit cours
 
 **No demand evidence is in the brief.** That is not a reason to stop; it is the first thing to fix. The cheapest version: ten conversations with people who match the avatar, asking what they buy now and what they paid for it. Write down their words, not your summary of them.
 
+**Where this sits in the Egyptian market:**
+
+- Published estimates of cash-on-delivery share of Egyptian online orders range from about 45% to about 70%, and the sources disagree because they measure different things (share of orders vs share of value vs share of shoppers). **[VERIFIED]** · <https://cloumerce.com/blog/egypt-ecommerce-statistics>
+- Egypt's National Wages Council approved a private-sector minimum wage of EGP 8,500 a month, effective 1 January 2027. **[VERIFIED]** · <https://www.cairo.gov.eg/en/news/2026/11/16/7f014abd1b964d9cb60efe0ec32570e4>
+
 ## 📍 WHERE
 
 | Platform | Shape | How discovery works there | What it is for |
@@ -78,6 +83,18 @@ The day counts are the plan's structure. The gates are the numbers the plan can 
 
 Payment today: cash on delivery only, collected by the courier at the door. **[ASSUMED]** · owner-stated, confirm before launch
 
+Payment routes at this price, in order of what they cost you:
+
+- **Cash on delivery** - still the default expectation for a first order; the courier collects, and returns cost you the shipping both ways
+- **InstaPay** - instant bank transfer by handle; cheapest for the seller, needs the buyer to have the app
+- **Mobile wallet** - Vodafone Cash and similar; good for buyers without a bank card
+- **Card** - needs a payment processor and a business entity most small sellers do not have on day one
+- **Instalments** - valU, Sympl, Souhoola and bank plans; relevant above a few thousand EGP, not at this price
+
+- Mobile wallets reached about 67 million in Egypt, with more than EGP 4 trillion in transactions over the same period, per the same central bank keynote. **[VERIFIED]** · <https://pafix.org/news/pafix-2026-opens-central-bank-reports-egp-13-trillion-in-digital-banking>
+
+Keep delivery payment, because that is what the buyer expects, and add one prepaid route: a prepaid order is the only order you can plan stock around.
+
 **The first three moves.**
 
 - Put the label, the maker and the registration number on the page above the price.
@@ -96,4 +113,6 @@ Payment today: cash on delivery only, collected by the courier at the door. **[A
 
 ## 🔍 Sources
 
-_No verified claim in this run: every statement came from the brief. That is the honest state of a plan built without research._
+- <https://cloumerce.com/blog/egypt-ecommerce-statistics> - Published estimates of cash-on-delivery share of Egyptian online orders range from about 45% to about 70%, and
+- <https://www.cairo.gov.eg/en/news/2026/11/16/7f014abd1b964d9cb60efe0ec32570e4> - Egypt's National Wages Council approved a private-sector minimum wage of EGP 8,500 a month, effective 1 Januar
+- <https://pafix.org/news/pafix-2026-opens-central-bank-reports-egp-13-trillion-in-digital-banking> - Mobile wallets reached about 67 million in Egypt, with more than EGP 4 trillion in transactions over the same 

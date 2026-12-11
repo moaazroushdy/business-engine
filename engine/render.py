@@ -72,7 +72,8 @@ def doc_plan(ctx: Context, brief_path: str) -> str:
     country = b.get("business.country", "")
     city = b.get("business.city", "")
     unit = b.get("business.unit", "unit")
-    country = COUNTRY_NAMES.get(country.upper(), country)
+    cc = b.get("business.country", "").upper()
+    country = COUNTRY_NAMES.get(cc, country)
     L.literal("unit_name", unit, "the unit name from the brief")
     if b.get("business.sells"):
         L.literal("sells_text", b.get("business.sells"))
@@ -123,7 +124,7 @@ def doc_plan(ctx: Context, brief_path: str) -> str:
         out.append("**No demand evidence is in the brief.** That is not a reason to stop; it is the first thing to "
                    "fix. The cheapest version: ten conversations with people who match the avatar, asking what they "
                    "buy now and what they paid for it. Write down their words, not your summary of them.")
-    if country.upper() == "EG":
+    if cc == "EG":
         out += ["", "**Where this sits in the Egyptian market:**", "",
                 "- " + _pack_claim(ctx, "cod_share"),
                 "- " + _pack_claim(ctx, "min_wage")]
@@ -202,7 +203,7 @@ def doc_plan(ctx: Context, brief_path: str) -> str:
     if pay:
         out.append(ctx.say(f"Payment today: {pay}.", path="economics.payment"))
         out.append("")
-    if country.upper() == "EG":
+    if cc == "EG":
         out.append("Payment routes at this price, in order of what they cost you:")
         out.append("")
         for r in PACK["payment_routes"]:

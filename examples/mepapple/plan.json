@@ -205,9 +205,24 @@
       "source": ""
     },
     {
+      "label": "VERIFIED",
+      "text": "Published estimates of cash-on-delivery share of Egyptian online orders range from about 45% to about 70%, and the sources disagree because they measure different things (share of orders vs share of value vs share of shoppers).",
+      "source": "https://cloumerce.com/blog/egypt-ecommerce-statistics"
+    },
+    {
+      "label": "VERIFIED",
+      "text": "Egypt's National Wages Council approved a private-sector minimum wage of EGP 8,500 a month, effective 1 January 2027.",
+      "source": "https://www.cairo.gov.eg/en/news/2026/11/16/7f014abd1b964d9cb60efe0ec32570e4"
+    },
+    {
       "label": "ASSUMED",
       "text": "Payment today: cash on delivery only, collected by the courier at the door.",
       "source": ""
+    },
+    {
+      "label": "VERIFIED",
+      "text": "Mobile wallets reached about 67 million in Egypt, with more than EGP 4 trillion in transactions over the same period, per the same central bank keynote.",
+      "source": "https://pafix.org/news/pafix-2026-opens-central-bank-reports-egp-13-trillion-in-digital-banking"
     },
     {
       "label": "VERIFIED",
