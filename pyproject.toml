@@ -1,0 +1,16 @@
+[project]
+name = "business-engine"
+version = "1.0.0"
+description = "A brief in: a business plan, a marketing campaign and three offer tiers out, with a gate that fails an invented number."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+business-engine = "engine.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["engine"]

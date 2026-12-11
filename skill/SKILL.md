@@ -3,6 +3,8 @@ name: titan-business-growth
 description: Turn a business brief into a marketing plan and the film plan that goes with it. Runs five phases in order - market and business model, offer architecture, value and pricing, objections, then sales narrative, hooks and landing page - and only then the attention and distribution layer. Load it when a business needs positioning, three priced offer tiers, objection responses, ranked hooks, a per-platform content plan and a 7/30/60/90 roadmap, or when a studio film needs the marketing that surrounds it. Frameworks here are doctrine, not measurement: every claim in an output is labelled verified, assumed or hypothesis, and anything that needed a source carries its URL.
 ---
 
+> **This copy carries the doctrine, not the generator.** The skill was written for the shorts-studio repo, where `generate.py` and `film_handoff.py` live. Here the executable layer is `engine/` at the repo root: it enforces the same rules in code and adds the gate in `engine/gate.py`, which re-reads the finished files. Read this file and its references for the frameworks; run `python3 -m engine` for the output.
+
 # TITAN business growth
 
 A business becomes sellable when one person with one problem can see the outcome, believe it, get it fast, and do almost nothing to receive it. This skill finds that person, builds that offer, prices it, answers the objections, and writes the marketing that carries it - in that order, because a hook written before the offer is a guess.
