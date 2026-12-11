@@ -1,0 +1,74 @@
+{
+  "business": {
+    "name": "Mepapple",
+    "type": "product",
+    "unit": "box of 30 capsules",
+    "category": "dietary supplement",
+    "sells": "a 30-capsule dietary supplement in one box, sold direct from its own Arabic-first storefront",
+    "mechanism": "a single daily capsule whose label statement is that it contributes to the normal formation of red blood cells and haemoglobin, made in Egypt by Med Care under NFSA registration 4252/2022",
+    "stage": "pre-launch",
+    "country": "EG",
+    "city": "Cairo"
+  },
+  "market": {
+    "customer": "an Egyptian adult who has been told their haemoglobin is low, or who feels flat most afternoons, and who already buys a supplement from a pharmacy or an online seller",
+    "alternative": "an imported supplement bought from a pharmacy counter or a marketplace listing, chosen on the pharmacist's word or on price",
+    "pain": "flat by mid-afternoon and told their haemoglobin is low, with a shelf of half-finished boxes at home",
+    "outcome": "one daily habit they can keep, from a box they can read",
+    "sacrifice": "learning a new routine",
+    "demand_evidence": [],
+    "avatar_short": "someone whose haemoglobin came back low",
+    "avatar_ar": "اللي الهيموجلوبين بتاعه واطي",
+    "pain_short": "tired by mid-afternoon",
+    "pain_ar": "تعبان بعد الضهر",
+    "outcome_ar": "روتين يومي تقدر تكمل عليه",
+    "alternative_short": "an imported supplement from a pharmacy shelf",
+    "alternative_ar": "مكمل مستورد من الصيدلية"
+  },
+  "economics": {
+    "currency": "EGP",
+    "price": 140,
+    "unit_cost": 60,
+    "delivery_cost": 45,
+    "payment": "cash on delivery only, collected by the courier at the door",
+    "capacity_per_week": 60
+  },
+  "goal": {
+    "target_month": 30000,
+    "deadline": "90 days",
+    "hours_per_week": 6
+  },
+  "assets": {
+    "proof": [
+      "NFSA registration 4252/2022 on the box",
+      "made in Egypt by Med Care"
+    ],
+    "channels": [
+      "instagram",
+      "tiktok",
+      "facebook"
+    ],
+    "gift": null
+  },
+  "constraints": {
+    "banned_claims": [
+      "cures",
+      "treats",
+      "يعالج",
+      "يشفي",
+      "بديل عن الدوا"
+    ],
+    "required_disclosures": [
+      "NFSA registration 4252/2022"
+    ]
+  },
+  "placeholders": [
+    "economics.unit_cost",
+    "economics.delivery_cost",
+    "economics.capacity_per_week",
+    "goal.target_month",
+    "goal.hours_per_week"
+  ],
+  "sources": {},
+  "note": "Product, price, maker and registration are from the owner's own storefront. The cost, delivery, capacity and target figures are placeholders the owner replaces with real numbers; the plan prints them as placeholders."
+}

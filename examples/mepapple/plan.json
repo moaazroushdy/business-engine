@@ -1,0 +1,218 @@
+{
+  "business": {
+    "name": "Mepapple",
+    "type": "product",
+    "unit": "box of 30 capsules",
+    "category": "dietary supplement",
+    "sells": "a 30-capsule dietary supplement in one box, sold direct from its own Arabic-first storefront",
+    "mechanism": "a single daily capsule whose label statement is that it contributes to the normal formation of red blood cells and haemoglobin, made in Egypt by Med Care under NFSA registration 4252/2022",
+    "stage": "pre-launch",
+    "country": "EG",
+    "city": "Cairo"
+  },
+  "price": 140.0,
+  "currency": "EGP",
+  "tiers": [
+    {
+      "key": "single",
+      "name": "One box of 30 capsules",
+      "price": 140.0,
+      "anchor": "the current price, and the floor under it is EGP 105 (cost plus delivery)",
+      "includes": [
+        "one box of 30 capsules",
+        "the label's own directions, unedited"
+      ]
+    },
+    {
+      "key": "course",
+      "name": "Three x box of 30 capsules, delivered once",
+      "price": 420.0,
+      "anchor": "three units at full price; the buyer saves EGP 90 in delivery",
+      "includes": [
+        "three box of 30 capsules",
+        "delivery charged once instead of three times",
+        "a written when-to-take-it card"
+      ]
+    },
+    {
+      "key": "standing",
+      "name": "One box of 30 capsules a month, standing order",
+      "price": 140.0,
+      "anchor": "the same unit price each month, with EGP 45 of delivery dropped per month",
+      "includes": [
+        "one box of 30 capsules a month",
+        "delivery included",
+        "skip or stop any month, no call needed"
+      ]
+    }
+  ],
+  "hooks_top": [
+    {
+      "rank": 1,
+      "archetype": "Call-out + outcome",
+      "en": "If you are someone whose haemoglobin came back low and tired by mid-afternoon, this is for you.",
+      "ar": "لو انت اللي الهيموجلوبين بتاعه واطي وتعبان بعد الضهر، الفيديو ده ليك.",
+      "status": "ready",
+      "score": 6
+    },
+    {
+      "rank": 2,
+      "archetype": "Call-out + outcome",
+      "en": "For someone whose haemoglobin came back low who have already tried an imported supplement from a pharmacy shelf and got nowhere.",
+      "ar": "لكل اللي الهيموجلوبين بتاعه واطي جرّبوا مكمل مستورد من الصيدلية ومافيش نتيجة.",
+      "status": "ready",
+      "score": 6
+    },
+    {
+      "rank": 3,
+      "archetype": "Call-out + outcome",
+      "en": "someone whose haemoglobin came back low? One thing nobody tells you about one daily habit they can keep, from a box they can read.",
+      "ar": "اللي الهيموجلوبين بتاعه واطي؟ الحاجة الوحيدة اللي محدش بيقولها عن روتين يومي تقدر تكمل عليه.",
+      "status": "ready",
+      "score": 6
+    },
+    {
+      "rank": 4,
+      "archetype": "Contrarian / myth-buster",
+      "en": "Stop buying dietary supplement before you check these three things.",
+      "ar": "بلاش تشتري dietary supplement قبل ما تشوف التلاتة دول.",
+      "status": "ready",
+      "score": 6
+    },
+    {
+      "rank": 5,
+      "archetype": "Contrarian / myth-buster",
+      "en": "The advice about tired by mid-afternoon that keeps failing people, and why.",
+      "ar": "النصيحة اللي الكل بيقولها عن تعبان بعد الضهر وبتفشل، وليه.",
+      "status": "ready",
+      "score": 6
+    },
+    {
+      "rank": 6,
+      "archetype": "Contrarian / myth-buster",
+      "en": "Cheap dietary supplement is not the saving you think it is.",
+      "ar": "dietary supplement الرخيص مش توفير زي ما انت فاكر.",
+      "status": "ready",
+      "score": 6
+    },
+    {
+      "rank": 7,
+      "archetype": "Time-compressed how-to",
+      "en": "The 10-minute routine that replaces tired by mid-afternoon.",
+      "ar": "روتين 10 دقيقة بدل تعبان بعد الضهر.",
+      "status": "ready",
+      "score": 6
+    },
+    {
+      "rank": 8,
+      "archetype": "Time-compressed how-to",
+      "en": "How to get to one daily habit they can keep, from a box they can read without learning a new routine.",
+      "ar": "إزاي توصل لـروتين يومي تقدر تكمل عليه من غير learning a new routine.",
+      "status": "ready",
+      "score": 6
+    },
+    {
+      "rank": 9,
+      "archetype": "Time-compressed how-to",
+      "en": "One habit, 30 days, and what to expect on each.",
+      "ar": "عادة واحدة، 30 يوم، وإيه اللي هيحصل في كل مرحلة.",
+      "status": "ready",
+      "score": 6
+    },
+    {
+      "rank": 10,
+      "archetype": "Curiosity / mechanism",
+      "en": "The part of Mepapple that does the work, and the part that is decoration.",
+      "ar": "الجزء اللي بيعمل الشغل في Mepapple، والجزء اللي ديكور.",
+      "status": "ready",
+      "score": 6
+    }
+  ],
+  "roadmap": [
+    {
+      "phase": 1,
+      "day": 7,
+      "title": "Set the ground",
+      "work": [
+        "the page carries the label, the maker and the registration number",
+        "one prepaid payment route live next to delivery",
+        "the tracking sheet that records every order and where it came from",
+        "the first ten conversations with people who match the avatar"
+      ],
+      "gate": "the page live, one prepaid route, and the first order traced to where it came from",
+      "measure": "orders per week, by pillar, from the tracking sheet"
+    },
+    {
+      "phase": 2,
+      "day": 30,
+      "title": "First sales",
+      "work": [
+        "publish at the capacity set above, every week, no gaps",
+        "answer the top three objections on camera",
+        "ask every buyer one question at delivery",
+        "watch which pillar brings orders, not which brings likes"
+      ],
+      "gate": "60 orders a week",
+      "measure": "orders per week, by pillar, from the tracking sheet"
+    },
+    {
+      "phase": 3,
+      "day": 60,
+      "title": "Repeat and referral",
+      "work": [
+        "turn the buyers into the proof: a photo, a reorder, a sentence",
+        "put the bundle at the reorder moment, not at the first sale",
+        "one referral mechanism that does not need an app",
+        "kill the two pillars that produced nothing"
+      ],
+      "gate": "119 orders a week",
+      "measure": "orders per week, by pillar, from the tracking sheet"
+    },
+    {
+      "phase": 4,
+      "day": 90,
+      "title": "Scale what worked",
+      "work": [
+        "double the pillar that produced orders",
+        "raise the price only after the value is visible on the page",
+        "add the second product only if the first is repeatable",
+        "write down what would make you stop"
+      ],
+      "gate": "199 orders a week",
+      "measure": "orders per week, by pillar, from the tracking sheet"
+    }
+  ],
+  "open_questions": [],
+  "claims": [
+    {
+      "label": "ASSUMED",
+      "text": "The buyer, in one sentence: an Egyptian adult who has been told their haemoglobin is low, or who feels flat most afternoons, and who already buys a supplement from a pharmacy or an online seller",
+      "source": ""
+    },
+    {
+      "label": "ASSUMED",
+      "text": "What they buy instead today: an imported supplement bought from a pharmacy counter or a marketplace listing, chosen on the pharmacist's word or on price. That is what every hook and every objection in this plan is arguing against.",
+      "source": ""
+    },
+    {
+      "label": "ASSUMED",
+      "text": "**Mepapple** sells a 30-capsule dietary supplement in one box, sold direct from its own Arabic-first storefront in Cairo, Egypt, at EGP 140 per box of 30 capsules.",
+      "source": ""
+    },
+    {
+      "label": "ASSUMED",
+      "text": "What it actually is: a single daily capsule whose label statement is that it contributes to the normal formation of red blood cells and haemoglobin, made in Egypt by Med Care under NFSA registration 4252/2022",
+      "source": ""
+    },
+    {
+      "label": "ASSUMED",
+      "text": "Payment today: cash on delivery only, collected by the courier at the door.",
+      "source": ""
+    },
+    {
+      "label": "VERIFIED",
+      "text": "Egypt's Supreme Council for Media Regulation requires that an advertised food product be registered with the National Food Safety Authority (or its facility accredited), that the registration number be stated throughout the ad, and that the ad match the product's own label data card.",
+      "source": "https://scm.gov.eg/%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%87-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D9%8A%D8%B5/"
+    }
+  ]
+}

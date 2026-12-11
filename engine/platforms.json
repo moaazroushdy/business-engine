@@ -1,0 +1,13 @@
+{
+  "note": "Planning defaults, not platform documentation. Confirm the current limits and formats in each platform's own docs before you build a calendar around them.",
+  "platforms": {
+    "tiktok": {"name": "TikTok", "shape": "vertical short video", "discovery": "cold reach depends on the first seconds and on watch time", "best_for": "strangers who do not know you"},
+    "instagram": {"name": "Instagram", "shape": "reels, carousels, stories", "discovery": "reels reach strangers, carousels and stories serve people who already follow", "best_for": "turning a viewer into a follower"},
+    "youtube_shorts": {"name": "YouTube Shorts", "shape": "vertical short video", "discovery": "search and suggested, slower burn than the feed", "best_for": "questions people type into a search box"},
+    "facebook": {"name": "Facebook", "shape": "video, groups, marketplace", "discovery": "groups and marketplace still carry local buying intent in Egypt", "best_for": "local buyers and repeat customers"},
+    "whatsapp": {"name": "WhatsApp", "shape": "status, broadcast, direct reply", "discovery": "no discovery at all: it only serves people who already have your number", "best_for": "the second order and delivery updates"},
+    "telegram": {"name": "Telegram", "shape": "channel posts", "discovery": "no discovery; a channel is a list you already own", "best_for": "announcements to people who opted in"},
+    "linkedin": {"name": "LinkedIn", "shape": "text posts, documents", "discovery": "professional graph, weak for consumer products", "best_for": "selling to businesses"},
+    "x": {"name": "X", "shape": "short text, video", "discovery": "reply-driven, weak for a local consumer product", "best_for": "a niche that already lives there"}
+  }
+}

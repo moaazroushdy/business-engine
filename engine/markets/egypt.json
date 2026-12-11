@@ -1,0 +1,63 @@
+{
+  "market": "Egypt",
+  "currency": "EGP",
+  "verified": [
+    {
+      "id": "cod_share",
+      "claim": "Published estimates of cash-on-delivery share of Egyptian online orders range from about 45% to about 70%, and the sources disagree because they measure different things (share of orders vs share of value vs share of shoppers).",
+      "source": "https://cloumerce.com/blog/egypt-ecommerce-statistics",
+      "published": "2026-09-21",
+      "use": "Quote it as a range with the source attached, or measure your own split. Never quote a single figure as fact."
+    },
+    {
+      "id": "instapay",
+      "claim": "The Central Bank of Egypt reported InstaPay and the instant payment network passing 24 million registered customers and 2.4 billion transactions worth about EGP 7 trillion through September 2026.",
+      "source": "https://pafix.org/news/pafix-2026-opens-central-bank-reports-egp-13-trillion-in-digital-banking",
+      "published": "2026-11-10",
+      "use": "A prepaid route is worth having for a meaningful share of buyers; it is not the default yet."
+    },
+    {
+      "id": "wallets",
+      "claim": "Mobile wallets reached about 67 million in Egypt, with more than EGP 4 trillion in transactions over the same period, per the same central bank keynote.",
+      "source": "https://pafix.org/news/pafix-2026-opens-central-bank-reports-egp-13-trillion-in-digital-banking",
+      "published": "2026-11-10",
+      "use": "Wallet collection is a real option for a small merchant, not an exotic one."
+    },
+    {
+      "id": "min_wage",
+      "claim": "Egypt's National Wages Council approved a private-sector minimum wage of EGP 8,500 a month, effective 1 January 2027.",
+      "source": "https://www.cairo.gov.eg/en/news/2026/11/16/7f014abd1b964d9cb60efe0ec32570e4",
+      "published": "2026-11-16",
+      "use": "A price is affordable or not relative to a monthly income. Compare against this floor, and say which income you are assuming."
+    },
+    {
+      "id": "internet",
+      "claim": "Egypt had 98.2 million internet users at the end of 2025, 82.7% penetration, and 51.6 million social media user identities in October 2025.",
+      "source": "https://datareportal.com/reports/digital-2026-egypt",
+      "published": "2025-12",
+      "use": "Reach is not the constraint. Being seen by the right person is."
+    },
+    {
+      "id": "ad_rules",
+      "claim": "Egypt's Supreme Council for Media Regulation requires that an advertised food product be registered with the National Food Safety Authority (or its facility accredited), that the registration number be stated throughout the ad, and that the ad match the product's own label data card.",
+      "source": "https://scm.gov.eg/%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%87-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D9%8A%D8%B5/",
+      "published": "2025-02-04",
+      "use": "For a supplement, this decides the words in every ad: label language only, registration number on screen, no medical claims."
+    }
+  ],
+  "assumed": [
+    {
+      "id": "price_bands",
+      "claim": "A consumer product priced at a low three-digit EGP figure sits inside an everyday purchase for a salaried buyer, and above an impulse buy for a student.",
+      "basis": "a planning judgement against the verified minimum wage above, not a survey",
+      "verify": "ask ten buyers in the avatar what they paid for the last thing like this"
+    }
+  ],
+  "payment_routes": [
+    {"id": "cod", "name": "Cash on delivery", "note": "still the default expectation for a first order; the courier collects, and returns cost you the shipping both ways"},
+    {"id": "instapay", "name": "InstaPay", "note": "instant bank transfer by handle; cheapest for the seller, needs the buyer to have the app"},
+    {"id": "wallet", "name": "Mobile wallet", "note": "Vodafone Cash and similar; good for buyers without a bank card"},
+    {"id": "card", "name": "Card", "note": "needs a payment processor and a business entity most small sellers do not have on day one"},
+    {"id": "instalments", "name": "Instalments", "note": "valU, Sympl, Souhoola and bank plans; relevant above a few thousand EGP, not at this price"}
+  ]
+}

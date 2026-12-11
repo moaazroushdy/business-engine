@@ -1,0 +1,704 @@
+{
+  "entries": [
+    {
+      "key": "weeks_month",
+      "value": 4.33,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "weeks in a month, a planning constant",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "working_days_month",
+      "value": 20.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "working days in a month, a planning constant",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "brief_str_1",
+      "value": 0.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "text supplied by the brief",
+      "structural": true,
+      "literal": "box of 30 capsules"
+    },
+    {
+      "key": "brief_str_2",
+      "value": 0.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "text supplied by the brief",
+      "structural": true,
+      "literal": "a 30-capsule dietary supplement in one box, sold direct from its own Arabic-first storefront"
+    },
+    {
+      "key": "brief_str_3",
+      "value": 0.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "text supplied by the brief",
+      "structural": true,
+      "literal": "a single daily capsule whose label statement is that it contributes to the normal formation of red blood cells and haemoglobin, made in Egypt by Med Care under NFSA registration 4252/2022"
+    },
+    {
+      "key": "brief_num_4",
+      "value": 140.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "a number supplied by the brief",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "brief_num_5",
+      "value": 60.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "a number supplied by the brief",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "brief_num_6",
+      "value": 45.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "a number supplied by the brief",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "brief_num_7",
+      "value": 60.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "a number supplied by the brief",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "brief_num_8",
+      "value": 30000.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "a number supplied by the brief",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "brief_str_9",
+      "value": 0.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "text supplied by the brief",
+      "structural": true,
+      "literal": "90 days"
+    },
+    {
+      "key": "brief_num_10",
+      "value": 6.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "a number supplied by the brief",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "brief_str_11",
+      "value": 0.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "text supplied by the brief",
+      "structural": true,
+      "literal": "NFSA registration 4252/2022 on the box"
+    },
+    {
+      "key": "brief_str_12",
+      "value": 0.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "text supplied by the brief",
+      "structural": true,
+      "literal": "NFSA registration 4252/2022"
+    },
+    {
+      "key": "run_date",
+      "value": 0.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "the day the plan was generated",
+      "structural": true,
+      "literal": "11 December 2026"
+    },
+    {
+      "key": "unit_name",
+      "value": 0.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "the unit name from the brief",
+      "structural": true,
+      "literal": "box of 30 capsules"
+    },
+    {
+      "key": "sells_text",
+      "value": 0.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "fixed text, not a measurement",
+      "structural": true,
+      "literal": "a 30-capsule dietary supplement in one box, sold direct from its own Arabic-first storefront"
+    },
+    {
+      "key": "placeholder_list",
+      "value": 0.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "fixed text, not a measurement",
+      "structural": true,
+      "literal": "economics.unit_cost economics.delivery_cost economics.capacity_per_week goal.target_month goal.hours_per_week"
+    },
+    {
+      "key": "price",
+      "value": 140.0,
+      "unit": "EGP",
+      "formula": "from the brief",
+      "label": "ASSUMED",
+      "note": "owner-stated price",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "payment_fee",
+      "value": 0.0,
+      "unit": "EGP",
+      "formula": "no payment fee in the brief",
+      "label": "ASSUMED",
+      "note": "zero until the brief names a processor fee",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "unit_cost",
+      "value": 60.0,
+      "unit": "EGP",
+      "formula": "from the brief",
+      "label": "ASSUMED",
+      "note": "owner-stated cost",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "margin_unit",
+      "value": 35.0,
+      "unit": "EGP",
+      "formula": "price 140 - cost 60 - delivery 45 - fee 0",
+      "label": "HYPOTHESIS",
+      "note": "",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "margin_pct",
+      "value": 25.0,
+      "unit": "",
+      "formula": "margin / price",
+      "label": "HYPOTHESIS",
+      "note": "",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "max_refund_pct",
+      "value": 25.0,
+      "unit": "",
+      "formula": "margin / price",
+      "label": "HYPOTHESIS",
+      "note": "a refund guarantee is affordable up to this share of orders, before it eats all margin",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "goal_target_month",
+      "value": 30000.0,
+      "unit": "EGP",
+      "formula": "from the brief",
+      "label": "ASSUMED",
+      "note": "owner-stated monthly revenue target",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "orders_for_target",
+      "value": 858.0,
+      "unit": "",
+      "formula": "target 30,000 / margin 35",
+      "label": "HYPOTHESIS",
+      "note": "orders per month to hit the stated revenue target",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "capacity_week",
+      "value": 60.0,
+      "unit": "",
+      "formula": "from the brief",
+      "label": "ASSUMED",
+      "note": "owner-stated capacity",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "capacity_month",
+      "value": 260.0,
+      "unit": "",
+      "formula": "weekly capacity x 4.33 weeks",
+      "label": "HYPOTHESIS",
+      "note": "monthly ceiling at the stated capacity",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "min_posts",
+      "value": 3.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "floor: a channel that posts less than this is not a channel",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "max_posts",
+      "value": 15.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "ceiling: above this a solo operator drops quality",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "hours_week",
+      "value": 6.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "from the brief",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "posts_per_hour",
+      "value": 2.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "planning rule: two finished short posts per working hour",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "posts_week",
+      "value": 12.0,
+      "unit": "",
+      "formula": "hours 6 x 2 per hour, floor 3, ceiling 15",
+      "label": "ASSUMED",
+      "note": "a planning rule, not a measurement",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "posts_month",
+      "value": 52.0,
+      "unit": "",
+      "formula": "posts per week x 4.33, rounded",
+      "label": "HYPOTHESIS",
+      "note": "",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "weekly_orders_need",
+      "value": 198.15242494226328,
+      "unit": "",
+      "formula": "monthly orders for the target / 4.33 weeks",
+      "label": "HYPOTHESIS",
+      "note": "the pace the target needs, spread evenly",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "phase_days_1",
+      "value": 7.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "a phase boundary in the roadmap",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "phase_days_2",
+      "value": 30.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "a phase boundary in the roadmap",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "phase_days_3",
+      "value": 60.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "a phase boundary in the roadmap",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "phase_days_4",
+      "value": 90.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "a phase boundary in the roadmap",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "gate_orders_2",
+      "value": 60.0,
+      "unit": "",
+      "formula": "weekly need x 0.3 of the ramp, rounded up",
+      "label": "HYPOTHESIS",
+      "note": "ramp chosen by the plan; change it to what your first weeks actually do",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "gate_orders_3",
+      "value": 119.0,
+      "unit": "",
+      "formula": "weekly need x 0.6 of the ramp, rounded up",
+      "label": "HYPOTHESIS",
+      "note": "ramp chosen by the plan; change it to what your first weeks actually do",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "gate_orders_4",
+      "value": 199.0,
+      "unit": "",
+      "formula": "weekly need x 1.0 of the ramp, rounded up",
+      "label": "HYPOTHESIS",
+      "note": "ramp chosen by the plan; change it to what your first weeks actually do",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "tier1_price",
+      "value": 140.0,
+      "unit": "EGP",
+      "formula": "the current single-unit price, unchanged",
+      "label": "ASSUMED",
+      "note": "owner-stated price",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "tier2_price",
+      "value": 420.0,
+      "unit": "EGP",
+      "formula": "3 x 140 with delivery charged once",
+      "label": "HYPOTHESIS",
+      "note": "bundle at full unit price: the saving is delivery, not a discount",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "tier3_price",
+      "value": 140.0,
+      "unit": "EGP",
+      "formula": "one unit per month at the same unit price",
+      "label": "HYPOTHESIS",
+      "note": "standing order: no discount, the value is that it never runs out",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "tier1_floor",
+      "value": 105.0,
+      "unit": "EGP",
+      "formula": "unit cost + delivery",
+      "label": "HYPOTHESIS",
+      "note": "the price below which an order loses money",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "tier2_saving",
+      "value": 90.0,
+      "unit": "EGP",
+      "formula": "two deliveries not charged",
+      "label": "HYPOTHESIS",
+      "note": "the only saving in this bundle is delivery",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "tier3_saving",
+      "value": 45.0,
+      "unit": "EGP",
+      "formula": "one delivery dropped each month",
+      "label": "HYPOTHESIS",
+      "note": "the only saving in a standing order is delivery",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "v_dream_single",
+      "value": 6.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not a measurement",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "v_like_single",
+      "value": 7.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not a measurement",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "v_time_single",
+      "value": 3.0,
+      "unit": "",
+      "formula": "days until the buyer gets the result",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not from a measurement",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "v_effort_single",
+      "value": 0.2,
+      "unit": "",
+      "formula": "hours the buyer has to spend",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not from a measurement",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "value_single",
+      "value": 69.99999999999999,
+      "unit": "",
+      "formula": "(6 x 7) / (3 x 0.2)",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not from a measurement",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "v_dream_course",
+      "value": 7.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not a measurement",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "v_like_course",
+      "value": 7.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not a measurement",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "v_time_course",
+      "value": 7.0,
+      "unit": "",
+      "formula": "days until the buyer gets the result",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not from a measurement",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "v_effort_course",
+      "value": 0.2,
+      "unit": "",
+      "formula": "hours the buyer has to spend",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not from a measurement",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "value_course",
+      "value": 35.0,
+      "unit": "",
+      "formula": "(7 x 7) / (7 x 0.2)",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not from a measurement",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "v_dream_standing",
+      "value": 8.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not a measurement",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "v_like_standing",
+      "value": 7.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not a measurement",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "v_time_standing",
+      "value": 30.0,
+      "unit": "",
+      "formula": "days until the buyer gets the result",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not from a measurement",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "v_effort_standing",
+      "value": 0.1,
+      "unit": "",
+      "formula": "hours the buyer has to spend",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not from a measurement",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "value_standing",
+      "value": 18.666666666666668,
+      "unit": "",
+      "formula": "(8 x 7) / (30 x 0.1)",
+      "label": "ASSUMED",
+      "note": "score from a stated rule, not from a measurement",
+      "structural": false,
+      "literal": ""
+    },
+    {
+      "key": "archetype_count",
+      "value": 10.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "the ten hook archetypes this engine ships",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "hooks_per_archetype",
+      "value": 3.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "three variants per archetype",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "hook_count",
+      "value": 30.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "archetypes x variants",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "calendar_weeks",
+      "value": 2.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "two weeks shown; the calendar repeats after that",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "calendar_posts",
+      "value": 24.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "posts per week x weeks shown",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "banned_count",
+      "value": 5.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "words the brief forbids in a claim",
+      "structural": true,
+      "literal": ""
+    },
+    {
+      "key": "disclosure_0",
+      "value": 0.0,
+      "unit": "",
+      "formula": "",
+      "label": "ASSUMED",
+      "note": "a required disclosure from the brief",
+      "structural": true,
+      "literal": "NFSA registration 4252/2022"
+    }
+  ]
+}

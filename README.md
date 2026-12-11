@@ -1,0 +1,122 @@
+# business-engine
+
+**A brief goes in. A plan, a campaign and an offer set come out — and a gate refuses the output if a single number cannot be accounted for.**
+
+This is not a prompt. It is a small Python engine (standard library only) that turns a business brief into eight documents you can act on, then checks its own work.
+
+```
+brief.json  ->  PLAN.md  OFFERS.md  CAMPAIGN.md  HOOKS.md  PITCH.md  LANDING.md  EVIDENCE.md  QUESTIONS.md
+                + plan.json + ledger.json
+```
+
+## Why it exists
+
+Most AI marketing output fails in one of two ways: it is generic, or it invents a number. This engine is built against both. It refuses to print a figure that is not in the brief or computed from it, labels every statement `VERIFIED`, `ASSUMED` or `HYPOTHESIS`, and then a separate gate re-reads the finished files and fails the build if any number on the page cannot be traced to the register that produced it.
+
+A plan with an honest hole is usable. A plan with a filled-in guess is a trap the owner repeats to a customer.
+
+## Quickstart
+
+```bash
+python3 -m engine run examples/mepapple.brief.json --out out/mepapple
+python3 -m engine check out/mepapple          # the gate, on the files, after they are written
+python3 -m engine questions examples/mepapple.brief.json   # what the brief did not answer
+```
+
+No dependencies. Python 3.10 or newer.
+
+Run it interactively and it asks at most five questions, only the ones the brief left open:
+
+```bash
+python3 -m engine run my-brief.json --out out/mine --interactive
+```
+
+## What comes out
+
+The plan is in the 5W + H shape, each block with an emoji signpost, written for a person who has never read a strategy book:
+
+| mark | block | what is in it |
+| --- | --- | --- |
+| 🎯 | Who | the buyer in one sentence, and what they buy instead today |
+| 🧩 | What | the product or service, the mechanism, the three tiers |
+| ❓ | Why | demand evidence with links, or an honest statement that there is none |
+| 📍 | Where | the channels, how discovery works on each, and which one to start with |
+| 💰 | How much | margin, break-even, the order count the target needs, the capacity ceiling |
+| 🗓 | When | the 7/30/60/90 roadmap, each phase with a gate |
+| ⚙️ | How | the first three moves, the content cadence, the payment routes |
+
+Then three decisions, the open questions, and the source list.
+
+The other files go deeper on one thing each: the three offers with their anchors (`OFFERS.md`), the platform calendar (`CAMPAIGN.md`), thirty ranked hooks in English and Egyptian Arabic (`HOOKS.md`), the pitch at three lengths (`PITCH.md`), the landing page section by section (`LANDING.md`), every claim with its label and link (`EVIDENCE.md`), and what the brief still owes (`QUESTIONS.md`).
+
+`plan.json` carries the same facts structured, so another tool can read the plan without parsing prose. `ledger.json` is the register of every number the run was allowed to use, with its formula.
+
+## The four rules the code enforces
+
+1. **Every claim carries one label.** `VERIFIED` needs a link. `ASSUMED` says what would replace it. `HYPOTHESIS` shows the arithmetic. The renderer has no other way to emit a sentence: prose goes through `Context.say()`.
+2. **Every number comes from the ledger.** A number enters the output only through `Ledger.fmt()`, with its formula and its label. The gate then re-reads the files and fails any number that is not in `ledger.json`.
+3. **Refusals are structural.** No invented market size, competitor price, follower count, conversion rate or revenue projection. If the brief does not carry it, the output says `missing` and names what would settle it. A competitor price appears only with a URL, and only if the brief supplied one.
+4. **Banned claim words are checked.** A brief can list words its campaign must never use (a health claim, a guarantee, a regulatory phrase). The gate fails the build if one appears in any generated hook or post.
+
+The gate also checks that three tiers exist with a price and an anchor each, that at least thirty hooks exist, that every `VERIFIED` line carries a link, and that required disclosures appear in the campaign.
+
+```
+$ python3 -m engine check out/mepapple
+GATE PASS - labels, links, numbers, disclosures, tiers and hooks all check out
+```
+
+Break a rule and it says where:
+
+```
+$ python3 -m engine check out/broken
+GATE FAIL - 2 problem(s)
+  - PLAN.md:44: number 12,000 is not in the register
+  - OFFERS.md:23: VERIFIED with no link
+```
+
+## What it does not do
+
+- **It does not research.** It has no web access. Verified claims come from the brief and from the Egypt pack that ships with it. If you want a competitor price in the plan, put the competitor's URL in the brief; the engine will not go and find one.
+- **It does not know your market.** The avatar, the pain and the alternatives are only as good as what the brief says. A thin brief produces a thin plan with visible holes, which is the point.
+- **It does not promise results.** There is no revenue projection anywhere, because the inputs for one do not exist. Where content cannot promise an order count, `CAMPAIGN.md` says which of the four factors are unknown.
+- **Platform notes are planning defaults, not platform documentation.** Confirm formats and limits in each platform's own docs.
+- **The Egypt pack is small and dated.** Six sourced facts, each with a link and a publication date. It is a starting point, not a market study.
+
+## Egypt mode
+
+When the brief says the business is Egyptian, the plan switches to EGP, quotes the payment routes that actually clear (cash on delivery, InstaPay, mobile wallets, card, instalments), and puts the regulatory line in front of the campaign: a food product must be registered with the National Food Safety Authority, the registration number must be stated throughout the ad, and the ad must match the product's label. That last one decides the words in every hook for a supplement.
+
+Each of those claims carries its URL and date in `engine/markets/egypt.json`.
+
+## Where the thinking comes from
+
+The frameworks are Alex Hormozi's (offers, value, pricing, objections) and Gary Vaynerchuk's (attention, content, distribution), applied as public doctrine. Neither is quoted as an authority, and neither's private data is claimed. The doctrine layer is the `titan-business-growth` skill, lifted whole into `skill/` — it was written for this user's video studio and is reproduced here as the seed.
+
+Five open repos were read before this was designed; `CREDITS.md` says what each one contributed and under which licence.
+
+## Layout
+
+```
+skill/              the doctrine: SKILL.md and eight references (offers, pricing, objections,
+                    hooks, landing page, attention, market audit, output format)
+engine/
+  model.py          labels, the numbers ledger, the brief, the run context
+  intake.py         at most five questions, only what the brief did not answer
+  economics.py      margin, break-even, capacity, the refund ceiling
+  offer.py          three tiers, each price anchored to a named number, value scores from rules
+  objections.py     the eight things a buyer says before no
+  hooks.py          thirty hooks across ten archetypes, ranked, with Egyptian Arabic lines
+  campaign.py       per-platform calendar and the 7/30/60/90 roadmap
+  pitch.py          the pitch at three lengths
+  landing.py        the twelve landing-page sections
+  render.py         writes the documents; the only path from facts to prose
+  gate.py           re-reads the files and fails what it cannot account for
+  markets/egypt.json  six sourced facts, with links and dates
+  platforms.json    planning defaults per platform
+examples/           a real brief, and the output it produced
+tests/              the gate's own tests
+```
+
+## Licence
+
+MIT. See `LICENSE` and `CREDITS.md`.
