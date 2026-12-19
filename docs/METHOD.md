@@ -36,3 +36,20 @@ A number that is not in the register is a number somebody made up. The gate does
 It checks that numbers are traceable, not that they are right. A wrong input in the brief produces a plan that is internally consistent and externally wrong. That is the brief's problem to fix, and `QUESTIONS.md` names the inputs that would change the most.
 
 It also cannot tell whether a hook is good. It can only tell whether the hook used a number it was not allowed to use.
+
+<!-- bounded-hill-climbing:v1 -->
+## Bounded Hill Climbing — every stage + final whole
+
+Core: [skills/bounded-hill-climbing/SKILL.md](../skills/bounded-hill-climbing/SKILL.md). This repo uses bounded
+candidate tournaments at every meaningful stage and again on the final whole:
+diverse candidates → frozen objective + hard gates → cheap screening → diverse
+beam/Pareto → one-lever refinement → keep only measured improvement above noise →
+ledger → final-whole climb. Micro budget = 3 candidates/beam 2/1+1 rounds.
+Standard = 5–8 screened to beam 3, max 2 refinement rounds/stage + max 3 final
+rounds. Deep only by explicit owner order. Stop on target, 2 no-keep rounds,
+marginal gain/noise, evaluator disagreement, or cap — never very long loops.
+
+- **Domain:** business
+- **Stage map:** audience/pain → offer → pricing/unit economics → channel/message → sales process → final business case
+- **Every existing skill** carries a skill-specific Bounded Hill-Climb Contract.
+- **Ledger:** `docs/hill-climb-ledger.md`.
