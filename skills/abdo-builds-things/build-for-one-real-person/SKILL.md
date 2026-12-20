@@ -22,3 +22,23 @@ description: Build a useful app/product for one real named person with a painful
 ## تطبيق عند المالك
 - **PWA تذكير جرعات وإعادة شراء للمكملات:** عميل Mepapple/Mepatendo يذكَّر بالجرعة، عدّاد علبة ينبّه قبل النفاد فيعيد الطلب في وقته بدل الانقطاع، ابن/ابنة يتابع من بعيد، تقرير PDF للطبيب. بلا متجر وبلا اشتراك على العميل.
 - **أداة متابعة أطباء:** ملف لكل طبيب، خط زمني زيارات/طلبات/دفعات، تذكير تصعيدي بعد الزيارة وقبل نفاد مخزون الصيدلية، مالية لكل عميل — بديل الإكسل والواتساب المبعثر.
+
+<!-- hook-taxonomy-mandatory:v1 -->
+## Hooks Mandatory (owner order 2026-12-20)
+Every video/output here MUST pass the hook gate
+(`skills/hook-taxonomy-mandatory/SKILL.md`, 36 hook types:
+anticipation, fake-out, danger, curiosity gap, incomplete list,
+process-first, before/after, impossible number, villain, confession,
+wrong-answer, countdown, comparison, shock, question, pattern
+interrupt, audio/text hooks, and more). No script/render without
+declared hook: types, source scene, Frame 0, 0-4 word text, first
+line, first sound, open question, stakes, partial/full payoff times.
+STORY LAW: open at the MOST EXCITING scene (cold open / in medias
+res), withhold its outcome, then rewind/continue and return to that
+scene for payoff; never setup/greeting/logo/title/definition first.
+Muted 2s: topic+stakes+question. Hill-climb 5-8 hook TYPES -> beam 3
+-> blind pairwise; partial payoff ~25%, re-hook 40-60%, full payoff +
+callback. Adaptation here: pain/identity/objection-first opening toward the decision. Truth/Arabic veto;
+measure VVSA/stayed + APV/completion, predicted vs realised logged.
+Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
+claim, lead-magnet engagement, not proof); no hook guarantees virality.

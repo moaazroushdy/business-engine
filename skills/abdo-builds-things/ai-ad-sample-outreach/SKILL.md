@@ -37,3 +37,23 @@ description: Win paid AI ad work by making a 10-second spec sample for a chosen 
 - اختبر الموديلات بثبات تفصيلة العلامة الحرجة أثناء الحركة (دوائر العبوة، عقارب ساعة، سحّابة حقيبة) لا بجمال لقطة عامة؛ وعند الحاجة صوّر اليدين الحقيقيتين ودع AI يغير الخلفية.
 - قسّم الإعلان ملفات قابلة للتعديل (صعود/تعثر/عبوة وخاتمة) وأنقذ اللقطة بالمقص قبل إعادة التوليد. أرقام معلنة: صورة 148 نقطة، افتتاحية 700، عيّنة صحيحة من أول مرة 848، تجربته الفعلية 2,723 نقطة إجمالًا بدقة 480p.
 - إيقاع الموسيقى من صوت المنتج: خبطة مكررة + رنين بينها + صوت الفتح خبطة أخيرة بعد صمت؛ ووصف الفعل الدرامي لا نوع الإعلان، واختبار أعمى بين نسختين.
+
+<!-- hook-taxonomy-mandatory:v1 -->
+## Hooks Mandatory (owner order 2026-12-20)
+Every video/output here MUST pass the hook gate
+(`skills/hook-taxonomy-mandatory/SKILL.md`, 36 hook types:
+anticipation, fake-out, danger, curiosity gap, incomplete list,
+process-first, before/after, impossible number, villain, confession,
+wrong-answer, countdown, comparison, shock, question, pattern
+interrupt, audio/text hooks, and more). No script/render without
+declared hook: types, source scene, Frame 0, 0-4 word text, first
+line, first sound, open question, stakes, partial/full payoff times.
+STORY LAW: open at the MOST EXCITING scene (cold open / in medias
+res), withhold its outcome, then rewind/continue and return to that
+scene for payoff; never setup/greeting/logo/title/definition first.
+Muted 2s: topic+stakes+question. Hill-climb 5-8 hook TYPES -> beam 3
+-> blind pairwise; partial payoff ~25%, re-hook 40-60%, full payoff +
+callback. Adaptation here: pain/identity/objection-first opening toward the decision. Truth/Arabic veto;
+measure VVSA/stayed + APV/completion, predicted vs realised logged.
+Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
+claim, lead-magnet engagement, not proof); no hook guarantees virality.
