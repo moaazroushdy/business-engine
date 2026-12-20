@@ -259,3 +259,54 @@ creator-reported); in-medias-res/cold-open screenwriting craft
 unfinished-task, loss-aversion (Kahneman/Tversky) as mechanism
 rationale, not view guarantees. Daily 100-video study + own-channel
 VVSA/APV re-rank this taxonomy with measured outcomes only.
+
+## Retention/pacing addendum — Loading-Bar Psychology (owner 2026-12-20)
+Source: Max Hindle reel https://www.facebook.com/reel/1493835712956954/
+(creator-reported pacing claim, not controlled proof). Mechanism:
+**expanded pacing + perceived progress + sunk-cost retention** — start
+fast (hook pays a micro-win immediately), middle points expand
+progressively (each beat slightly longer/deeper as viewer investment
+grows), end fast (payoff lands quickly, no tail). A visible progress
+structure (loading bar, checklist, incomplete table, counter) makes
+progress feel faster and nearer; zigzag/segmented progress reads as
+more movement than a smooth bar. This is the pacing twin of the
+incomplete-list open loop: viewer sees shape + distance to payoff and
+stays because leaving wastes invested progress (sunk cost).
+Rules: declare payoff schedule truthfully in brief (micro-payoff times,
+expansion beats, final payoff time); progress UI must map to REAL
+completed beats — perceived-progress tricks must NEVER deceive about
+actual payoff timing, fake-fill a bar, or stretch the middle with
+padding. If middle expands, value density must expand with it.
+Measure APV/completion + drop-off points vs linear pacing, one variable.
+
+## Addendum — Numbered-specificity text hook + trial retest (owner 2026-12-20)
+Source: Shehab reel https://www.facebook.com/reel/1493510355942634/
+(1,384 likes / 48 comments): same video reposted as Instagram Trial
+Reel to non-followers, ONLY on-screen text hook changed — vague text
+vs numbered specific "5 عادات..." — claimed 7K -> 80K views.
+**Label: HYPOTHESIS TO TEST** (creator claim, not controlled; owner
+correction 2026-12-20: never prejudge/dismiss a mechanism from theory
+without testing it). Mechanism candidates: (a) numbered-specificity
+text hook — a true count + specific noun in Frame-0 text beats vague
+text (extends #23 number hook + #36 text hook); (b) trial/seed-
+audience packaging retest — same video, one variable changed (text
+hook), shown to non-follower seed to re-measure packaging cleanly.
+Constraints to design around (not verdicts): platform re-upload rules
+(YouTube re-upload without genuine addition loses reach; use native
+trial/test features where offered), no duplicate spam, rights/claims
+unchanged. Measure VVSA/stayed + APV/completion + share/save, not
+views alone.
+
+## Mandatory experiment protocol (owner correction 2026-12-20)
+Untested claims are labelled **HYPOTHESIS TO TEST**, never dismissed
+or promoted from theory. Every new mechanism/hook claim gets a
+one-variable experiment before verdict:
+1. Pre-declare: hypothesis, the ONE variable changed (e.g. only
+   Frame-0 text hook; only pacing shape; only hook type), control,
+   metrics (VVSA/stayed, APV/completion, share/save/comment, views),
+   sample/window (seed size, hours, platform surface), keep/kill rule
+   (effect size above noise, e.g. VVSA +5pts with APV not worse).
+2. Run on trial/seed audience or comparable slot; same video otherwise.
+3. Ledger result (predicted vs realised) in brief + router ranking;
+   verdict only after measured test; inconclusive = retest bigger,
+   not dismissal. Platform rules are design constraints, not verdicts.
